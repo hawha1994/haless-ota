@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>安装 HALESS</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: #f2f2f7;
+      color: #1c1c1e;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #000; color: #f2f2f7; }
+      .card { background: #1c1c1e !important; border-color: #2c2c2e !important; }
+      .meta, .tips { color: #a1a1a6 !important; }
+      .tip-box { background: #2c2c2e !important; }
+    }
+    .card {
+      width: 100%;
+      max-width: 390px;
+      background: #fff;
+      border: 1px solid #e5e5ea;
+      border-radius: 24px;
+      padding: 28px 22px 24px;
+      text-align: center;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08);
+    }
+    .icon {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      margin: 0 auto 14px;
+      display: block;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
+      object-fit: cover;
+    }
+    .icon-fallback {
+      background: #007aff;
+      color: #fff;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 84px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.02em; }
+    .meta { margin: 0 0 22px; font-size: 13px; color: #6e6e73; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 14px;
+      background: #007aff;
+      color: #fff;
+      font-size: 17px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); opacity: 0.88; }
+    .tips {
+      margin-top: 14px;
+      font-size: 12px;
+      color: #6e6e73;
+      line-height: 1.5;
+    }
+    .tip-box {
+      margin-top: 18px;
+      padding: 14px;
+      border-radius: 14px;
+      background: #f2f2f7;
+      text-align: left;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .tip-box b { display: block; margin-bottom: 4px; font-size: 13px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; word-break: break-all; opacity: 0.72; margin-top: 10px; }
+    #wechat-mask {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      color: #fff;
+      padding: 28px;
+      font-size: 18px;
+      text-align: right;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div id="wechat-mask">点击右上角「···」<br/>选择 <b>在 Safari 中打开</b><br/>即可一键安装 ↗</div>
+  <main class="card">
+    <img src="icon.png" alt="icon" class="icon">
+    <h1>HALESS</h1>
+    <p class="meta">版本 2.0.5 · 专属已签名安装包</p>
+    <a class="btn" href="itms-services://?action=download-manifest&amp;url=https://hawha1994.github.io/haless-ota/h66g1/manifest.plist">一键安装到 iPhone</a>
+    <p class="tips">请在 <b>Safari 浏览器</b> 中点击按钮<br/>弹窗出现后点「安装」，然后返回桌面等待图标加载完成</p>
+    <div class="tip-box">
+      <b>装好后启用键盘：</b>
+      1. 打开「设置 → 通用 → 键盘 → 键盘 → 添加新键盘」选 <b>HALESS</b><br/>
+      2. 点进 <b>HALESS</b> → 打开「<b>允许完全访问</b>」<br/>
+      3. 打开桌面上的 HALESS App 完成配置即可
+      <div class="mono">Bundle ID: dev.currant4970.cygnus5677<br/>App Group: group.dbb983eb4fef3016.1</div>
+    </div>
+  </main>
+  <script>
+    if (/MicroMessenger|QQ\//i.test(navigator.userAgent)) {
+      document.getElementById('wechat-mask').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
